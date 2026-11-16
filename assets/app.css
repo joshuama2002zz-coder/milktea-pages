@@ -33,11 +33,13 @@ body.playing #play{opacity:0}
 #pill u{display:inline-block;width:.8px;height:14px;background:rgba(255,255,255,.25);margin:0 8px 0 8px}
 #pill span{color:rgba(255,255,255,.88)}
 #author{left:15px;bottom:calc(var(--lift,0px) + 134px);width:360px;height:33px}
-#author .av{position:absolute;left:0;top:0;width:33px;height:33px;border-radius:50%;overflow:hidden;background:#C8161D;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;border:.6px solid rgba(255,255,255,.15)}
+#author .av{position:absolute;left:0;top:0;width:33px;height:33px;border-radius:50%;overflow:hidden;background:#2F8F7B;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:700;border:.6px solid rgba(255,255,255,.15)}
 #author .av img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;left:0;top:0}
-#author .meta{position:absolute;left:41px;top:0;height:33px;display:flex;align-items:center;gap:10px}
-#author .nm{font-size:15.5px;font-weight:600;white-space:nowrap}
+#author .meta{position:absolute;left:41px;top:0;height:33px}
+#author .r1{display:flex;align-items:center;gap:10px;height:21px;margin-top:-1.5px}
+#author .nm{font-size:15px;font-weight:600;white-space:nowrap;line-height:21px}
 #author .fo{height:21px;line-height:21px;width:49px;text-align:center;border-radius:10.5px;background:#FF2442;font-size:12.5px;font-weight:600}
+#author .bio{height:13px;line-height:13px;margin-top:-.5px;font-size:11px;color:rgba(255,255,255,.62);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:290px}
 #author .dm{position:absolute;right:0;top:0;line-height:33px;font-size:16px;font-weight:500;color:rgba(255,255,255,.6)}
 #title{left:15px;bottom:calc(var(--lift,0px) + 104px);width:360px;height:22px;line-height:22px;font-size:14.5px;color:rgba(255,255,255,.93);display:flex;white-space:nowrap}
 #title .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
